@@ -1,0 +1,14 @@
+node_modules/
+build/
+dist/
+coverage/
+.DS_Store
+*.log
+.env*
+!.env.example
+.venv/
+venv/
+__pycache__/
+*.pyc
+grievances.db
+.streamlit/secrets.toml

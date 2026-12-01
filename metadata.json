@@ -1,0 +1,6 @@
+{
+  "name": "GrievAI — AI-Powered Grievance Intelligence System",
+  "description": "Government-tech grievance intelligence platform with Gemini AI complaint analysis, root cause intelligence, duplicate detection, smart priority prediction, and solution recommendations.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
